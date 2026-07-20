@@ -1,0 +1,6 @@
+table_name = to_be_loaded
+customer =no
+departments =yes
+products =no
+order =no
+order_items =no
